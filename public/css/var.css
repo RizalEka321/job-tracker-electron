@@ -1,0 +1,53 @@
+:root {
+  /* Base */
+  --white: #ffffff;
+  --black: #000000;
+
+  /* Background */
+  --bg-color: #f4f6fb;
+  --card-bg: #ffffff;
+  --accent-color: #eef4ff;
+
+  /* Text */
+  --text-color: #5b5b5b;
+  --text-muted: #6b7280;
+  --text-heading: #1f2937;
+
+  /* Highlight / Accent */
+  --highlight-color: #3b82f6; /* biru modern (aksi utama) */
+
+  /* Semantic colors */
+  --color-primary: #3b82f6;
+  --color-primary-hover: #2563eb;
+  --color-primary-disabled: #a5b4fc;
+
+  --color-secondary: #111827;
+  --color-secondary-hover: #1f2937;
+  --color-secondary-disabled: #9ca3af;
+
+  --color-info: #6366f1;
+  --color-info-hover: #4f46e5;
+  --color-info-disabled: #c7d2fe;
+
+  --color-success: #22c55e;
+  --color-success-hover: #16a34a;
+  --color-success-disabled: #bbf7d0;
+
+  --color-danger: #ef4444;
+  --color-danger-hover: #dc2626;
+  --color-danger-disabled: #fecaca;
+
+  --color-warning: #facc15;
+  --color-warning-hover: #eab308;
+  --color-warning-disabled: #fef3c7;
+
+  --border-color: #e5e7eb;
+  --invalid-border: #ef4444;
+  --invalid-color: #ef4444;
+  --border-color-active: #2563eb;
+  --holder-color: #9ca3af;
+}
+
+.hidden {
+  display: none !important;
+}
